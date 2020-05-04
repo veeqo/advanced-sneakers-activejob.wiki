@@ -2,4 +2,5 @@ Advanced [Sneakers](https://github.com/jondot/sneakers) adapter for [ActiveJob](
 
 ## Read more
 
-[How to handle connections to the database](../Working-with-database)
+* [How to handle database connections](Working-with-database)
+* [How to fix workers errors related to code reload in development](Worker-errors-in-development-mode)
