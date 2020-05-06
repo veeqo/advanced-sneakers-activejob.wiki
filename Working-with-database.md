@@ -47,7 +47,7 @@ AdvancedSneakersActiveJob.configure do |config|
       after_fork: lambda {
         Rails.logger.info('Worker: Reconnecting to the database')
         threads_count = Sneakers::Worker::Classes.call.map { |w| w.queue_opts.fetch(:threads) { AdvancedSneakersActiveJob.config.sneakers[:threads] } }.sum
-        config = Rails.application.config.database_configuration[Rails.env]
+        config = ActiveRecord::Base.configurations[Rails.env] || Rails.application.config.database_configuration[Rails.env]
         config['pool'] = threads_count
         ActiveRecord::Base.establish_connection(config)
         Rails.logger.info("Worker: Reconnected to the database with pool size #{threads_count}")
