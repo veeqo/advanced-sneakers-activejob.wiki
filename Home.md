@@ -4,3 +4,4 @@ Advanced [Sneakers](https://github.com/jondot/sneakers) adapter for [ActiveJob](
 
 * [How to handle database connections](Working-with-database)
 * [How to fix workers errors related to code reload in development](Worker-errors-in-development-mode)
+* [How to fix "Stack level too deep" on error reporting](Error-reporting)
